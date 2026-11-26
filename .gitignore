@@ -1,0 +1,13 @@
+# Datos y resultados del laboratorio (no publicar)
+backups/
+backups-versionados/
+recuperacion/
+*.log
+contador.txt
+ultimo-respaldo.txt
+*.img
+*.tar
+*.tar.gz
+*.tar.xz
+*.snar
+.incompleto-*/
